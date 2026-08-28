@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zaina's AI Assistant</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#f7f0ff,#eef7ff);color:#222}
+main{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:30px}
+.card{width:min(900px,100%);background:rgba(255,255,255,.92);border-radius:28px;padding:55px 30px;text-align:center;box-shadow:0 20px 60px rgba(50,30,80,.12)}
+.badge{display:inline-block;padding:8px 14px;border-radius:999px;background:#eee4ff;color:#6b3db8;font-weight:700;font-size:14px}
+h1{font-size:clamp(38px,8vw,72px);margin:20px 0 12px}
+p{max-width:650px;margin:0 auto 28px;line-height:1.7;font-size:18px;color:#555}
+.hint{display:inline-block;padding:14px 20px;border-radius:14px;background:#fff;border:1px solid #eee;color:#555}
+</style>
+</head>
+<body>
+<main>
+<section class="card">
+<span class="badge">✨ AI ASSISTANT</span>
+<h1>Hi, I'm Zaina's AI Assistant</h1>
+<p>Ask me a question and I'll do my best to help you. Click the chat bubble in the bottom corner to start a conversation.</p>
+<div class="hint">💬 Your AI chat is ready</div>
+</section>
+</main>
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="2wRvJYaL6CxZ5opOl5A9E";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
+</body>
+</html>
